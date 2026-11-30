@@ -1,6 +1,6 @@
 # Five LLMs as airline support agents: a τ²-bench evaluation
 
-I ran Sierra's [τ²-bench](https://github.com/sierra-research/tau2-bench) (τ³ release) on five models from Ollama Cloud, playing an airline customer-service agent: Kimi k3.1 Pro, DeepSeek v4.1 Flash, GLM 5.3, MiniMax m3.1 Flash and hy4. That was 60 simulated conversations: 3 airline tasks × 4 trials × 5 models. Then I read all 60 transcripts.
+I ran Sierra's [τ²-bench](https://github.com/sierra-research/tau2-bench) on five models from Ollama Cloud, playing an airline customer-service agent: Kimi k3.1 Pro, DeepSeek v4.1 Flash, GLM 5.3, MiniMax m3.1 Flash and hy4. That was 60 simulated conversations: 3 airline tasks × 4 trials × 5 models. Then I read all 60 transcripts.
 
 The scores are below. The more useful output is the failure analysis. It covers where the agents broke policy, where the grader and the transcripts disagreed, and what an agent team would turn into regression tests.
 
